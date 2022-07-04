@@ -4,41 +4,6 @@
 Termux é um aplicativo pra  android que roda um terminal linux,e te permite fazer quase tudo que um computador faria
 
 
-
-## Instalação
-
-
-Ele está disponível pra download na  play store,porém essa versão é completamente desatualizada e não deve ser baixada
-
-Você deve instalar diretamente no  github ou pelo f-droid
-
-
-Os links abaixo levam diretamente aos apks do fdroid,baixe ambos e os instale através do seu gerenciador de arquivos
-
-[clique aqui para baixar o termux](https://f-droid.org/repo/com.termux_118.apk)
-
-[clique aqui para baixar o termux styling](https://f-droid.org/repo/com.termux.styling_29.apk)
-
-[Clique aqui para instalar o termux api](https://f-droid.org/repo/com.termux.api_51.apk)
-
-
-Após instalar o termux,abra e cole o comando
-```
-apt update
-```
-
-Dê  enter,e após o processo terminar cole o comando
-
-```
-apt upgrade --fix-missing
-```
-
-Uma confirmação será necessária,confirme digitando **y**
-
-Esses dois comandos vão atualizar os pacotes do termux e  garantir que tudo está como deveria estar
-
-Após confirmar ele  irá continuar atualizando tudo,porém ira parar pra pedir algumas configurações,só ignore e dê **enter** toda vez
-
 ## Personalização
 
 A primeira coisa que você deve fazer após instalar é trocar a fonte do termux,pois a fonte padrão não exibe maior parte dos ícones
