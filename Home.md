@@ -5,3 +5,5 @@ Caso seja iniciante e não saiba o que ver primeiro, siga esta ordem
 1. [Conceitos básicos](https://github.com/outragedline/neovim-termux/wiki/Conceitos-B%C3%A1sicos)
 1. [Termux](https://github.com/outragedline/neovim-termux/wiki/Termux)
 1. [Neovim](https://github.com/outragedline/neovim-termux/wiki/Neovim)
+
+O resto é opcional
