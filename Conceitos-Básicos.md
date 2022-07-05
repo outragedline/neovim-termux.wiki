@@ -1,7 +1,7 @@
 
 # Conceitos básicos
 ---
-Caso você seha iniciante na área,pode acabar se confundindo com alguns termos,então aqui vai uma breve explicação sobre alguns conceitos básicos muito utilizados
+Caso você seja iniciante na área,pode acabar se confundindo com alguns termos,então aqui vai uma breve explicação sobre alguns conceitos básicos muito utilizados
 
 ## Diretórios
 Um diretório, como o nome já diz, é algo que aponta para uma direção
