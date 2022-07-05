@@ -1,5 +1,5 @@
 # Conteudo  recomendado
-Talvez você  esteja procurando por mais conteudo sobre vim para  aprender  a configurar ou usar o neovim da melhor forma possivel,então aqui estão alguns dos conteudos que me ajudaram muito a configurar o meu neovim
+Talvez você  esteja procurando por mais conteudo sobre vim para  aprender  a configurar ou usar o neovim da melhor forma possivel, então aqui estão alguns dos conteudos que me ajudaram muito a configurar o meu neovim
 
 ## 1- Neovim from scratch
 [link](https://youtube.com/playlist?list=PLhoH5vyxr6Qq41NFL4GvhFp-WLd5xzIzZ)
