@@ -1,25 +1,35 @@
 # Conteudo  recomendado
 Talvez você  esteja procurando por mais conteudo sobre vim para  aprender  a configurar ou usar o neovim da melhor forma possivel, então aqui estão alguns dos conteudos que me ajudaram muito a configurar o meu neovim
 
-## 1- Neovim from scratch
+## Neovim from scratch
 [link](https://youtube.com/playlist?list=PLhoH5vyxr6Qq41NFL4GvhFp-WLd5xzIzZ)
 Idioma - Inglês
 
 Essa foi sem dúvidas a minha fonte mais importante ao aprender sobre neovim e  lua,é uma série mo youtube onde você pode aprender muito sobre lua,vim api e plugins
 
-## 2- vim essentials
+## vim essentials
 [link](https://www.udemy.com/share/101K2e3@Q-UMrncWC04YwcD4E3ITpbgtqo80psmezb6byopt5a70fRADcPi8lc3IMtfMftb18A==/) 
 Idioma - Inglês
 
-Esse é um curso gratuito e bem curtinho da udemy  que pode te ajudar a decorar os keybidings do vim e melhorar a sua produtividade usando esse editor
+Esse é um curso gratuito e bem curtinho na udemy  que pode te ajudar a decorar os keybidings do vim e melhorar a sua produtividade usando esse editor
 
-## 3- Terminal root
+## Pequeno Manual do Programador Bash
+[site oficial do autor](https://blauaraujo.com/livro/) 
+Idioma - Português
+
+Esse é um livro que pode te ajudar a entender melhor sobre o fucionamento do terminal bash, justamente o utilizado no termux por padrão
+
+O livro foi disponibilizado gratuitamente pelo autor
+
+
+
+## Terminal root
 [link](https://youtube.com/playlist?list=PLUJBQEDDLNcnl-1CebtDi6tlt9TtsrkgP)
 Idioma - Português
 
 Esse é um canal do youtube que fala bastante sobre vim e neovim
 
-## 4- Manual do código
+## Manual do código
 [link](https://youtu.be/lm7y2hI6zME)
 Idioma - Português
 
