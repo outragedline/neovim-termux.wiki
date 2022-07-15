@@ -7,19 +7,21 @@ O termux é um emulador de terminal baseado em debian, e seu maior aliado ao pro
 
 Não é necessário fazer root no aparelho para utiliza-lo, porém algumas fucionalidades necessitam de  super usuario
 
+O tipo de terminal utilizado é o _Bash_
+
 ## Personalização
 
 A primeira coisa que você deve fazer após instalar é trocar a fonte do termux,pois a fonte padrão não exibe maior parte dos ícones
 
-Para trocar a fonte você só precisa apertar e segurar em qualquer lugar da tela até que apareçam as opções _**copy,paste,more...**_ , selecione a opção **more** e irá abrir um menu com algumas possíveis opções
+Para trocar a fonte você só precisa apertar e segurar em qualquer lugar da tela até que apareçam as opções _copy,paste,more..._ , selecione a opção _more_ e irá abrir um menu com algumas possíveis opções
 
-Procure pela opção **style** (ela só vai aparecer se o termux styling estiver instalado) ,ao selecionar **style** vão aparecer opções de mudar fonte e mudar cor de fundo
+Procure pela opção _style_ (ela só vai aparecer se o termux styling estiver instalado) ,ao selecionar _style_ vão aparecer opções de mudar fonte e mudar cor de fundo
 
 Você pode  escolher a fonte e cor que mais te agradarem,tambem é possível instalar novas fontes e cores caso queira
 
-Eu particularmente utilizo a cor **one dark** com a fonte **Hack**
+Eu particularmente utilizo a cor _one dark_ com a fonte _firacode_
 
-Isso só é possível com o **Termux styling** instalado
+Isso só é possível com o _Termux styling_ instalado
 
 O termux também pode ser personalizado usando um arquivo `.bashrc`
 
@@ -27,18 +29,29 @@ O termux também pode ser personalizado usando um arquivo `.bashrc`
 A interface do termux é a de um terminal comum,simplesmente uma tela onde você pode utilizar comandos linux
 
 ### Caixa de ferramentas
-
+[mais informações](https://wiki.termux.com/wiki/Touch_Keyboard) 
 Acima do teclado você verá uma caixa com ferramentas e teclas úteis  que não estão no teclado comum ou estão ali pra facilitar o acesso
 
-#### Teclas
-Com as teclas **HOME** e **END** você pode navegar diretamente pro começo ou final de uma linha de forma rápida
+#### Teclas Extras
+Com as teclas _HOME_ e _END_ você pode navegar diretamente pro começo ou final de uma linha de forma rápida
 
-Caso você aperte as teclas **CTRL** ou **ALT** por alguns segundos,ela irá ficar pressionada até que você aperte novamente para desativar
+Caso você aperte as teclas _CTRL_ ou _ALT_ por alguns segundos,ela irá ficar pressionada até que você aperte novamente para desativar
+
+Essas teclas podem ser personalizadas no arquivo  `~/.termux/termux.properties` seguindo o tutorial na [wiki oficial do termux](https://wiki.termux.com/wiki/Touch_Keyboard)
+
+Também existem outros botões como _F1,F2,F3 e assim por diante_, esses botões podem ser utilizados  _apertando o botão de aumentar o volume do seu celular_ juntamente com outra tecla 
+
+Isso tambem pode ser visto na [wiki oficial do termux](https://wiki.termux.com/wiki/Touch_Keyboard), mas os principais que são as teclas _FN_, você pode acessar apertando _aumentar volume+o numero que você quer
+
+_Aumentar volume+1 = F1_ , _aumentar volume+2 = F2_ e assim por diante
+
+_Aumentar volume+0 representa a tecla F10_
+
 
 #### Área de texto
 Arrastando a caixa de ferramentas da direita pra esquerda você irá abrir uma área de texto,onde você poderá utilizar as ferramentas comuns do teclado
 
-Tudo  que for digitado na área  de texto ficará nela até que você aperte **Enter**
+Tudo  que for digitado na área  de texto ficará nela até que você aperte _Enter_
 
 Caso o seu teclado suma,abrir a área de texto irá faze-lo voltar
 
@@ -47,9 +60,9 @@ A área de texto é muito útil em certas situações,porém pode causar alguns 
 ### Abrindo vários terminais
 No termux é possível abrir msis de um terminal por vez
 
-Para fazer isso você deve arrastar a tela na parte superior esquerda e então selecionar **new session**
+Para fazer isso você deve arrastar a tela na parte superior esquerda e então selecionar _new session_
 
-Note que ao lado de **new session** tem um botão  que ativa e desativa o teclado,você pode usar ele ao invés da área de texto quando seu teclado sumir.
+Note que ao lado de _new session_ tem um botão  que ativa e desativa o teclado,você pode usar ele ao invés da área de texto quando seu teclado sumir.
 
 ### zoom
 Você pode aumentar ou diminuir o zoom no termux fazendo movimento de pinça com 2 dedos
