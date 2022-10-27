@@ -1,13 +1,11 @@
 # Termux
 ---
 ## Sobre
-O termux é um emulador de terminal baseado em debian, e seu maior aliado ao programar  usando o celular
+O termux é um emulador de terminal open source desenvolvido para dispositivos android
 
-É uma ótima  ferramenta e com poucas limutações
+Com ele Você pode fazer quase tudo que uma pessoa faz em um computador linux comum
 
-Não é necessário fazer root no aparelho para utiliza-lo, porém algumas fucionalidades necessitam de  super usuario
-
-O tipo de terminal utilizado é o _Bash_
+Não é necessário root para usa-lo, porem tem suas limitações
 
 ## Personalização
 
@@ -23,7 +21,9 @@ Eu particularmente utilizo a cor _one dark_ com a fonte _firacode_
 
 Isso só é possível com o _Termux styling_ instalado
 
-O termux também pode ser personalizado usando um arquivo `.bashrc`
+O termux, assim como em qualquer outro terminal bash, pode ser personalizado com um arquivo .bashrc
+
+Esse é um assunto que entra mais no shell script então não vamos abordar muito, mas recomendo que pesquise sobre
 
 ## Interface
 A interface do termux é a de um terminal comum,simplesmente uma tela onde você pode utilizar comandos linux
@@ -37,11 +37,12 @@ Com as teclas _HOME_ e _END_ você pode navegar diretamente pro começo ou final
 
 Caso você aperte as teclas _CTRL_ ou _ALT_ por alguns segundos,ela irá ficar pressionada até que você aperte novamente para desativar
 
+
 Essas teclas podem ser personalizadas no arquivo  `~/.termux/termux.properties` seguindo o tutorial na [wiki oficial do termux](https://wiki.termux.com/wiki/Touch_Keyboard)
 
-Também existem outros botões como _F1,F2,F3 e assim por diante_, esses botões podem ser utilizados  _apertando o botão de aumentar o volume do seu celular_ juntamente com outra tecla 
+Também existem outros botões como _F1,F2,F3 e assim por diante_
 
-Isso tambem pode ser visto na [wiki oficial do termux](https://wiki.termux.com/wiki/Touch_Keyboard), mas os principais que são as teclas _FN_, você pode acessar apertando _aumentar volume+o numero que você quer
+Isso tambem pode ser visto na [wiki oficial do termux](https://wiki.termux.com/wiki/Touch_Keyboard), mas os principais que são as teclas _FN_, você pode acessar apertando _aumentar volume + o numero que você quer_
 
 _Aumentar volume+1 = F1_ , _aumentar volume+2 = F2_ e assim por diante
 
@@ -111,3 +112,11 @@ comando | execução
 
 Existe uma infinidade de outros comandos que você pode e deve pesquisar sobre,mas com esses você já consegue fazer a maioria das coisas sem problema
 
+## Proot distro
+Proot distro é uma ferramenta que te permite instalar uma distro linux no Termux
+
+Utilizando essa ferramenta você pode baixar um ubuntu, fedora, manjaro, arch, etc e usar no seu celular pra extender ainda mais seus horizontes
+
+Se você seguiu o metodo de instalação completo no README então você já tem um archlinux baixado e funcionando
+
+O archlinux é a melhor distro dentre as disponiveis no proot-distro, então recomendo continuar com ela

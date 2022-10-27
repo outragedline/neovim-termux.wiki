@@ -37,5 +37,3 @@ Os pacotes são basicamente como aquelas encomendas que você faz, elas chegam e
 
 
 Eles servem pra implementar novas funções no terminal que não vem instaladas por padrão, fucionando basicamente como extensões
-
-
