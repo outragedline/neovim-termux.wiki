@@ -84,6 +84,6 @@ Ranger é um gerenciador de arquivos CLI baseado em vim, é realmente muito úti
 
 Porem assim como o vim ele tem muitas opções de configurações e keymappings, o que pode não ser amigavel pra iniciantes
 
-## Instalação
+### Instalação
 archlinux: `sudo pacman -S ranger`
 Termux padrão: `apt install ranger`

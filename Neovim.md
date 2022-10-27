@@ -1,3 +1,6 @@
+# Desatualizado
+Essa pagina da wiki está desatualizada e possui muitos erros, se possível adie sua leitura até que seja atualizada (no maximo dia 28/10/22)
+
 # Neovim
 
 ## Sobre
