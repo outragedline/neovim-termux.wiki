@@ -1,26 +1,21 @@
-# Desatualizado
-Essa pagina da wiki está desatualizada e possui muitos erros, se possível adie sua leitura até que seja atualizada (no maximo dia 28/10/22)
-
 # Neovim
 
 ## Sobre
-A grande desvantagem de programar no celular é a falta de ides como vscode, pycharm, etc, porém com o termux é possivel configurae um editor de código completo e que chega no nível de um pc usando Neovim
+A grande dificuldade ao programar no celular é a falta de ferramentas, porém isso não é problema usando o neovim, pois é uma ferramenta muito mais leve, e tão poderosa quanto qualquer IDE
 
-O neovim é um editor de código baseado em vim, que é uma evolução do VI, o vim é muito utilizado por ser completamente personalizável, leve e com muitos truques úteis que podem aumentar a sua produtividade, 
-o vim pode ser configurado da maneira que você quiser, utilizando uma linguagem especifica pra isso chamada vim script
+Nesse tutorial você vai aprender o basico sobre neovim e especificamente sobre a [configuração](https://github.com/outragedline/neovim-termux) que preparei e disponibilizei pra você
 
-Já o neovim apresenta todas as vantagens do vim comum, mas a grande vantagem dele é que pode ser configurado utilizando a linguagem de programação Lua, o que permite a criação de muitos plugins complexos e uma inicialização mais rápida
+O neovim tem um tutorial embutido usando o comando `:Tutor`, depois de ler essa wiki e conseguir usar o basico do nvim, recomendo seguir o tutorial do `:Tutor` pra ir treinando
+
 
 ## Modos
 O vim fuciona com vários modos, onde cada um serve pra uma coisa, e saber usar eles é essencial
 
 Aqui vamos falar sobre os 4 modos principais e alguns truques que podem melhorar sua produtividade
 
-É reconendado que você abra algum arquivo pra ir treinando enquanto lê ou logo após ler
-
 ### Modo normal
 
-O modo normal é o modo que você vai utilizar como intermediário pra acessar outros modos, navegar pelo código ou usar hotkeys como `CTRL+s` pra salvar e `CTRL+x` pra fechar o neovim
+O modo normal é o modo que você vai utilizar como intermediário pra acessar outros modos, navegar pelo código ou usar hotkeys como `CTRL ALT s` pra salvar e `CTRL ALT x` pra fechar o neovim
 
 #### keybidings
 
@@ -57,7 +52,7 @@ você pode usar as teclas **HOME** e **END** da caixa de ferramentas no lugar da
 
 Coisas copiadas ou deletadas no vim não vão para a clipboard por padrão e só podem ser coladas usando o __*p*__ dentro do próprio vim
 
-Se quiser colar algo da clipboard no vim é nescessário ter o termux api instalado e a configuração ativa no neovim, caso você tenha feito tudo seguindo este readme, tudo que é nescessário já está devidamente instalado e configurado então não há com o que se preocupar
+Se quiser colar algo da clipboard no vim é nescessário ter o termux api instalado e a configuração ativa no neovim, caso você tenha feito tudo seguindo o README, tudo que é nescessário já está devidamente instalado e configurado então não há com o que se preocupar
 
 #### Ocultar linhas
 No neovim é possível ocultar várias linhas de código para que ocupem menos espaço na tela, isso é chamado de folding
@@ -150,6 +145,7 @@ comando | execução
 `:h alguma coisa` | busca a documentação de qualquer comando do vim ou plugins
 `:! comando do terminal` | colocar um `!` logo no começo significa que você quer rodar comandos do terminal através do neovim, por exemplo `:! pkg install luarocks`, isso irá instalar o luarocks como se fosse no terminal comum
 `:checkhealth` | checa se está tudo como drveria
+`:Tutor` | abre um tutorial introdutorio sobre o nvim
 
 #### Comandos especiais
 ##### pesquisar
@@ -203,43 +199,16 @@ O caractere `%` indica o caminho até o arquivo atual, então caso eu esteja edi
 
 
 
-## Atalhos gerais
+## Keymaps
 
-É possível mapear comandos para que sejam executados rapidamente, sem muito esforço e de maneira conveniente
+É possivel mapear um comando para um keymap como `CTRL s`, `leader gt` e coisas do tipo
 
+Você pode ver uma lista de todos os keymaps e pesquisar por algum em especifico usando o comando `Telescope keymaps`, que está mapeado para `leader fk`
 
-Aqui estão os atalhos que eu fiz, e que você poderá usar caso tenha baixado tudo seguindo este tutorial
+### Leader key
+O neovim tem uma tecla especial para keymaps chamada _leader key_, que por padrão é a tecla `\`, mas nessa configuração foi remapeada pra tecla `space`, a barra de espaço
 
-modo | atalho | comando executado | ação
----|---|---|---|---
-normal | CTRL+s | :w< CR> | salva o arquivo atual
-normal | ALT+s | :wa< CR> | salva todos os arquivos, exceto os sem nome ou readonly
-normal | CTRL+x | :qa< CR> | fecha todos os arquivos
-normal | CTRL+q | :wq< CR> | salva o split atual ou fecha o neovim
-normal | CTRL+u | :u < CR> | desfaz última ação
-normal | CTRL+r | :redo< CR> | refaz ultima ação desfeita
-normal | CTRL+h | :split< CR> | divide a tela horizontalmente
-normal | CTRL+j | :vsplit< CR> | divide a tela verticalmente
-normal | CTRL+Up | :resize +2< CR> | aumenta o tamanho do split horizontal
-normal | CTRL+Down | :resize -2< CR> | dminui o tamanho do split horizontal
-normal | CTRL+Left | :vertical resize -2< CR> | dminui o tamanho do split vertical
-normal | CTRL+Right | :vertical resize +2< CR> | aumenta o tamanho do split vertical
-normal | leader+h | CTRL+w+h | alterna para o split da esquerda
-normal | leader+j | CTRL+w+j | alterna para o split de baixo
-normal | leader+h | CTRL+w+k | alterna para o split de cima
-normal | leader+h | CTRL+w+l | alterna para o split da direita
-normal | CTRL+a | :NvimTreeToggle< CR> | abre o explorador de arquivos
-visual | p | _ dp | colar no modo visual apaga o texto selecionado e cola o texto copiado
-visual | > | > gv | adiciona uma indentação nas linhas selecionadas
-visual | < | < gv | remove uma indentação nas linhas selecionadas
-
-obs: o **CR** não é separado do **<**, porém fiz dessa maneira pra não dar erro na página
-
-Obs: A **leader key** no vim é por padrão o caractere `\`, porém eu remapeei para `-`, por ser uma tecla fácil de acessae na caixa de ferramentas, então quando ver algo mapeado com **leader**, no lugar de CTRL ou ALT, você irá alertar **-**
-
-As setas da caixa de ferramentas são mapeadas como **up, down, left, right**, então quando ver algo como CTRL+Up, saiba que é ctrl e a seta que aponta pra cima
-
-Existem outros atalhos específicos de plugins, eles serão explicados no tópico de seu respectivo plugin
+Ou seja, caso tenha algum keymap como `leader fk`, você só precisar apertar `space fk` rapidamente
 
 
 ## Plugins
@@ -280,10 +249,10 @@ Esses são os atalhos principais da nvimtree, é um plugin simples porém podero
 
 Se quiser ver os outros use o `g?`
 
-### vim-move
-[mais informações](https://github.com/matze/vim-move)
+### move.nvim
+[mais informações](https://github.com/fedepujol/move.nvim)
 
-O vim move é um plugin simples com uma unica função, mover coisas
+O move.nvim é um plugin simples com uma unica função, mover coisas
 
 No modo normal você pode mover a linha atual pra cima e pra baixo com `ALT+k` e `ALT+j`, tambem é possivel mover um caractere pros lados com `ALT+h` e `ALT+l`
 
@@ -300,7 +269,7 @@ Pra ativar ele é nescessário baixar o pacote com suporte para a linguagem que 
 
 Não gostou do highlighting do TreeSitter? É possivel desinstalar usando `:TSUninstall python`
 
-O TreeSitter também é o responsável por deixar os parenteses coloridos, então desinstalando isso também para de fucionar
+O TreeSitter também é o responsável por deixar os parenteses coloridos, logo isso também para de fucionar
 
 Para desabilitar o highlighting e/ou indentação sem desativar o resto, você pode rodar o comando `:TSDisable highlight` ou `:TSDisable Indent` toda vez que iniciar o neovim, ou adicionar sua linguagem a "highlight_disable_list" e "indent_disable_list" no arquivo `~/.config/nvim/lua/theme/treesitter.lua` linha 6 e 7
 
@@ -318,13 +287,11 @@ Para comentar uma parte da linha, selecione no modo visual e aperte `gb`
 
 
 ### Github copilot
-[mais informações](https://github.com/github/copilot.vim)
+[mais informações](https://github.com/zbirenbaum/copilot.lua)
 
-O vim tem suporte ao Github copilot e para ativar você só precisa usar o comando `:Copilot setup`, irá aparecer um código de 6 digitos, você copia e da enter, ele irá abrir automaticamente no github onde você só precisa colar seu código lá e ele vai configurar automaticamente
+O nvim tem suporte ao Github copilot e para ativar você só precisa usar o comando `:CopilotAuth`, irá aparecer um código de 6 digitos, você copia e da enter, ele irá abrir automaticamente no github onde você só precisa colar seu código lá e ele vai configurar automaticamente
 
-Para habilitar o copilot (caso ache que não esteja) você pode usar o `:Copilot enable`, e para desabilitar `:Copilot disable`
-
-Um outro comando legal é o `:Copilot panel` que mostra todas as sugestões disponíveis, porém ele pode causar alguns erros então se certifique de salvar seus arquivos antes de usar esse comando
+Você pode navegar nas sugestões do copilot usando `ALT ]` e `ALT [`, para negar a sugestão é `CTRL ]`
 
 ### ToggleTerm
 [mais informações](https://github.com/akinsho/toggleterm.nvim) 
@@ -341,8 +308,6 @@ Para abrir e fechar o terminal use o atalho mapeado **CTRL+t**
 
 O telescope é sem dúvidas um dos plugins mais importantes e úteis, pois ele tem uma infinidade de fucionalidades, todas ligadas a encontrar alguma coisa
 
-![imagem telescope]()
-
 #### Mapeamentos
 
 Se você quiser ver tudo que o telescope pode fazer, digite `:Telescope` e aperte **TAB**, é realmente muita coisa
@@ -355,6 +320,7 @@ leader+ff | :Telescope find_files< CR> | busca por arquivos
 leader+fg | :Telescope live_grep < CR>| busca por um texto dentro de todos os arquivos do diretório atual
 leader+fb | :Telescope buffers < CR>| procura por todos os buffers ativos
 leader+fh | :Telescope help_tags < CR> | busca por ajuda e documentação, parecido com o `:h`
+leader+fk | :Telescope keymaps < CR> | Busca por todos os keymaps do neovim
 
 Saber usar o telescope pode te poupar muito tempo
 
@@ -367,9 +333,12 @@ Essa é com certeza a parte mais complicada de se fazer no neovim, porém é uma
 #### Sobre
 O que exatamente é LSP? Basicamente é a abreviação de **language server protocol**, que é algo que te permite criar e instalar **servidores de linguagem**, esses servidores de linguagem te proporcionam essas festures tão importantes
 
-#### Lsp Installer
-[mais informações](https://github.com/williamboman/nvim-lsp-installer) 
+#### Mason
+[mais informações](https://github.com/williamboman/mason.nvim) 
 
+O mason é um gerenciador de pacotes relativamente novo criado pro neovim, e com ele você pode instalar LSPs, debug adapters e outras coisas
+
+##### LSP 
 O primeiro passo é instalar a lsp do servidor de linguagem que você queira
 
 você só precisa entrar em um arquivo da linguagem e usar o comando `:LspInstall`, irá aparecer uma lista com todos os servidores disponíveis pra aquele tipo de arquivo
@@ -378,7 +347,7 @@ Pesquise qual o melhor ou mais usado pra sua linguagem, recomendo o [vscode mark
 
 lsp installer utiliza vários gerenciadores de pacotes, caso a instalação dê erro, pode ser que você não tenha o gerenciador nescessário
 
-Para ver os gerenciadores instalados, use o comando `:checkhealth nvim-lsp-installer`
+Para ver os gerenciadores instalados, use o comando `:checkhealth`
 
 Após instalar o servidor, ele irá se configurar automaticamente usando o lsp-config
 
@@ -445,12 +414,12 @@ O primeiro passo é pesquisar quais os binários responsáveis por fazer esses s
 
 Agora que você já sabe quais binários irá precisar, pesquise como instalar eles
 
-No caso do python se usa o **black** pra formatação e o **flake8** para diagnósticos, então preciso instalar ambos
+No caso do python se usa o **autopep8** pra formatação e o **flake8** para diagnósticos, então preciso instalar ambos
 
 No caso deles, é possível instalar usando pip, o gerenciador de pacotes do python
 
 ```
-pip install black flake8
+pip install autopep8 flake8
 ```
 
 ##### Configurando os binários
@@ -468,15 +437,13 @@ Como visto na imagem acima, tudo que precisei fazer foi escrever dentro da lista
 
 É o mesmo com todos os binários, agora só falta testar e ver se está fucionando corretamente
 
-Tambem é possível passar argumentos ao configurar o binário, mas issoné algo meio avançado demais
-
-Nota: Substituí o black pelo autopep8, `pip autopep8`
+Tambem é possível passar argumentos ao configurar o binário, mas isso é algo meio avançado demais
 
 ##### Formatando
 
 Com os binários instalados e configurados, você pode formatar o arquivo atual com o comando
 ```
-:lua vim.lsp.buf.formatting()
+:lua vim.lsp.buf.format()
 ```
 Ou o atalho **CTRL+f**
 
@@ -500,6 +467,7 @@ gl | mostra os diagnósticos da linha atual
 leader+q | mostra uma lista com todos os diagnósticos do arquivos
 CTRL+f | formata o código
 CTRL+s | (modo insert) mostra a assinatura da função ou classe
+ca | code action, realiza ações como criar um construtor pra uma classe, renomear uma variavel e coisa do tipo
 
 
 ### Bufferline
@@ -538,8 +506,8 @@ E estão mapeados alguns atalhos para facilitar o uso desses comandos
 Atalho | Comando | ação
 ---|---|---
 leader+gs | :Gitsigns show< CR>| abre um novo buffer com o arquivo sem alterações desde o ultimo commit
-leader+gd | :Gitsigns toggle_deleted < CR> | mostra no arquivo atual tudo que foi deletado com linhas marcadas em vermelho
-leader+gt | :Gitsigns diffthis< CR> | abre o arquivo sem alterações em um split vertical e marca as alterações
+leader+gt | :Gitsigns toggle_deleted < CR> | mostra no arquivo atual tudo que foi deletado com linhas marcadas em vermelho
+leader+gd | :Gitsigns diffthis< CR> | abre o arquivo sem alterações em um split vertical e marca as alterações
 
 
 ## Personalização
@@ -575,10 +543,8 @@ Colorschemes é o nome usado pra se referir aos temas do neovim, e existem milha
 
 Nesta configuração eu já deixei instalado os meus favoritos
 
-1. navarasu/onedark.nvim (Configurado como default)
-2. sainnhe/sonokai
-3. morhetz/gruvbox
-4. LunarVim/onedarker.nvim
+1. onedark.nvim (Configurado como default)
+2. gruvbox
 
 Caso queira outro tema, irá precisar [instalar o plugin](#instalando-plugins)
 
@@ -611,11 +577,3 @@ Para setar um tema como default, adicione isso logo ao final do arquivo
 vim.cmd([[colorscheme tema]])
 ```
 Substitua "tema" pelo nome do tema que você deseja, e toda vez que o neovim for aberto ele estará lá, da forma como foi configurado
-
-### Atalhos
-Em breve...
-
-
-### Configurações
-Em breve...
-* 

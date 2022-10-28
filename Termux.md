@@ -96,6 +96,7 @@ comando | execução
 ---|---
 `mkdir nome` | cria um diretório com o nome passado
 `touch nome` | cria um arquivo com o nome especificado
+`cd` | abre o diretório home
 `cd diretorio` | abre o diretório especificado
 `rm arquivo` | apaga o arquivo especificado
 `rm -r diretorio` | apaga o diretório especificado
